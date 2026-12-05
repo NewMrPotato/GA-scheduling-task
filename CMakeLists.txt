@@ -16,7 +16,6 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(Catch2)
 
-add_executable(tests practice_temp/test_math.cpp)
 add_executable(ga_tests tests/ga_tests.cpp)
 add_executable(scheduling heterogeneous_machines/scheduling.cpp)
 add_executable(scheduling_tests tests/scheduling_tests.cpp)
@@ -25,7 +24,6 @@ add_executable(topological_sort_tests tests/topological_sort_tests.cpp)
 target_include_directories(scheduling PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 target_include_directories(scheduling_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
 
-target_link_libraries(tests PRIVATE Catch2::Catch2WithMain)
 target_link_libraries(ga_tests PRIVATE Catch2::Catch2WithMain)
 target_link_libraries(scheduling_tests PRIVATE Catch2::Catch2WithMain)
 

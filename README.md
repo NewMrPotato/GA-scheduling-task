@@ -1,5 +1,7 @@
 # Генетический алгоритм для построения расписаний
 
+Библиотека на C++20 с настраиваемым генетическим алгоритмом и примером планирования зависимых задач на неоднородных машинах. Пример ищет расписание с минимальным временем завершения всех задач с учётом времени выполнения и передачи данных между машинами.
+
 ## Содержание
 
 - [Структура проекта](#структура-проекта)
@@ -134,9 +136,9 @@ if ($LASTEXITCODE -eq 0) { .\scheduling.exe }
 
 ```powershell
 cmake -S . -B build
-cmake --build build --target ga_tests scheduling_tests topological_sort_tests
+cmake --build build
 ctest --test-dir build --output-on-failure
 ```
 
-CMake скачивает Catch2 при первой настройке. В текущем `CMakeLists.txt` также есть учебная цель `tests`, для которой нужен локальный файл `practice_temp/test_math.cpp`.
+CMake скачивает Catch2 при первой настройке.
 
